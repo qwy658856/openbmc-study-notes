@@ -12,9 +12,9 @@ Each note follows one real request or signal end to end, with line references, d
 
 | # | Topic | What it covers | Status |
 |---|-------|----------------|--------|
-| 1 | [D-Bus: the three roles, seen through LEDs](dbus/01-three-roles-led.md) | Providing, reading/writing, and watching D-Bus properties (sdbusplus, phosphor-led-manager, bmcweb) | 🚧 Draft |
-| 2 | [A PATCH request's journey through bmcweb](bmcweb/01-patch-request-lifecycle.md) | From bmcweb startup to the HTTP response: routing, ObjectMapper lookups, async callbacks, `AsyncResp` | 🚧 Draft |
-| 3 | [Debugging Redfish by layer](bmcweb/02-debug-by-layer.md) | Which layer to check for each Redfish error (401 / 403 / 404 / 400 / 500 / 204-but-nothing-happened) | 🚧 Draft |
+| 1 | [D-Bus: the three roles, seen through LEDs](dbus/01-three-roles-led.md) | Providing, reading/writing, and watching D-Bus properties (sdbusplus, phosphor-led-manager, bmcweb) | ✅ Done |
+| 2 | [A PATCH request's journey through bmcweb](bmcweb/01-patch-request-lifecycle.md) | From bmcweb startup to the HTTP response: routing, ObjectMapper lookups, async callbacks, `AsyncResp` | ✅ Done |
+| 3 | [Debugging Redfish by layer](bmcweb/02-debug-by-layer.md) | Which layer to check for each Redfish error (401 / 403 / 404 / 400 / 500 / 204-but-nothing-happened) | ✅ Done |
 
 Status: ✅ Done · 🚧 Draft · 📝 Planned
 
